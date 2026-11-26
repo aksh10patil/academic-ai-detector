@@ -6,6 +6,8 @@ Academic AI Detector (**PaperCheck Local**) runs an academic-tuned open-weight t
 
 > **Core Principle:** This is a **private pre-submission writing review aid**, **not** a plagiarism or academic misconduct detector. A high score means *"consider reviewing this passage for overly formulaic phrasing,"* never *"this passage is proven to be AI-generated."*
 
+![PaperCheck Local — Academic AI Detector dashboard showing local analysis of a 2017 research paper](docs/dashboard-preview.jpg)
+
 ---
 
 ## Why This Project Exists (and Why It Helps Students & Researchers)
@@ -115,6 +117,8 @@ academic-ai-detector/
 │           └── ExportButton.tsx
 ├── eval/
 │   └── benchmark.py                # Local calibration script (pre-2022 human vs AI)
+├── docs/
+│   └── dashboard-preview.jpg       # Dashboard screenshot for README
 └── project-guide.md                # Architecture and design specification
 ```
 
